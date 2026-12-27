@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 104" width="345" height="104">
+  <defs>
+    <linearGradient id="base" x2="0" y2="1">
+      <stop stop-color="#381e0c"/><stop offset=".06" stop-color="#160f0b"/>
+      <stop offset=".37" stop-color="#201a15"/><stop offset=".49" stop-color="#171412"/>
+      <stop offset=".51" stop-color="#0a0808"/><stop offset=".94" stop-color="#100b08"/>
+      <stop offset="1" stop-color="#402309"/>
+    </linearGradient>
+    <linearGradient id="gold" x1=".03" y1=".1" x2=".94" y2=".23">
+      <stop stop-color="#a65617"/><stop offset=".13" stop-color="#fca32b"/>
+      <stop offset=".26" stop-color="#fff4b0"/><stop offset=".38" stop-color="#d99328"/>
+      <stop offset=".63" stop-color="#804313"/><stop offset=".81" stop-color="#b3661f"/>
+      <stop offset=".96" stop-color="#ffdf7e"/><stop offset="1" stop-color="#bb6926"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2=".05" y2="1">
+      <stop stop-color="#fff9be"/><stop offset=".12" stop-color="#e5a12d"/>
+      <stop offset=".26" stop-color="#8e3d08"/><stop offset=".45" stop-color="#ffd360"/>
+      <stop offset=".56" stop-color="#fff5a9"/><stop offset=".77" stop-color="#ab551a"/>
+      <stop offset=".89" stop-color="#fac34e"/><stop offset="1" stop-color="#b56413"/>
+    </linearGradient>
+    <radialGradient id="pool" cx=".06" cy=".53" r=".82">
+      <stop stop-color="#e06d14" stop-opacity=".5"/><stop offset=".46" stop-color="#aa450f" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#170e07" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="split">
+      <stop stop-color="#fbaf3c" stop-opacity=".45"/>
+      <stop offset=".45" stop-color="#ffdc8c" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#f4c477" stop-opacity=".05"/>
+    </linearGradient>
+    <pattern id="vellum" patternUnits="userSpaceOnUse" width="40" height="22">
+      <path d="M0 0Q8 2 20 11T40 22M0 22q8-2 20-11T40 0M20 4l10 7-10 7-10-7Z"
+            fill="none" stroke="#be9155" stroke-width=".5" opacity=".15"/>
+      <path d="M20 7l1 3 4 1-4 1-1 3-1-3-4-1 4-1ZM0 0h5L0 4zm40 22h-5l5-4Z" fill="#ffc683" opacity=".06"/>
+    </pattern>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".35 .28" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <path id="thread" fill="none" d="M286 16h27q22 0 17 10c-4 9-22 5-18-4 4-10 23-8 19 4-3 9-22 14-21 24 1 8 22 20 20 31-2 9-19 10-19 1s20-8 19 0q0 7-19 7h-20"/>
+    <path id="knot" fill="none" d="M328 8c-8 5-6 14-3 20s6 12 1 19l-4 5 4 5c5 7 2 14-1 20s-5 14 3 19c7-5 5-15 1-22l-11-17c-4-8 4-14 9-23s10-19 1-26Z"/>
+  </defs>
+  <rect x="23" y="13" width="303" height="78" rx="6" fill="url(#base)" stroke="#2d1403" stroke-width="5"/>
+  <rect x="25" y="16" width="298" height="72" fill="url(#vellum)"/>
+  <rect x="26" y="16" width="296" height="72" fill="#fff" filter="url(#grain)" opacity=".073"/>
+  <rect x="23" y="14" width="302" height="76" fill="url(#pool)"/>
+  <path d="M86 52h226" stroke="url(#split)"/>
+  <path d="M306 21q-6 0-9 5t-12 3q7-1 8-3-10 2-22-5 9 3 15 1t20-1Zm8 58-16 4-18-4 9-2q5-1 8 1l-5 1 8 1c6-1 4-6 14-6Z" fill="#d69947" opacity=".14"/>
+  <rect x="22.5" y="13.5" width="302" height="77" rx="5" fill="none" stroke="url(#gold)" stroke-width="2.4"/>
+  <path d="M28 16h286M28 88h286" stroke="url(#gold)" stroke-width=".65" opacity=".84"/>
+  <path d="M96 12.5h84m63 77h65" stroke="url(#split)"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <use href="#thread" stroke="#2c1203" stroke-width="4"/>
+    <use href="#thread" stroke="url(#edge)" stroke-width="2"/>
+    <use href="#knot" stroke="#4e2408" stroke-width="4.5"/>
+    <use href="#knot" stroke="url(#edge)" stroke-width="2.3"/>
+    <path d="M318 30c-7 8-7 13 0 22-7 9-7 14 0 22M327 39l9 13-9 13" stroke="#261202" stroke-width="3.2" fill="none"/>
+    <path d="M318 30c-7 8-7 13 0 22-7 9-7 14 0 22M327 39l9 13-9 13" stroke="url(#edge)" stroke-width="1.4" fill="none"/>
+    <path d="M327 7l3 8-3 5-3-5ZM327 97l3-8-3-5-3 5ZM323 41l7 11-7 11-7-11Z" fill="url(#edge)" stroke="#5c2906" stroke-width="1"/>
+    <path d="M323 45l4 7-4 7-4-7Z" fill="#5d2a05"/>
+    <path d="M323 47l2.9 5-2.9 5-2.9-5Z" fill="#ffae25"/>
+    <path d="M323 47l-.5 5-2.4.1Z" fill="#fffdc0"/>
+    <path d="M323 57l-.5-5 3.4-.1Z" fill="#ae3c00"/>
+    <path d="M328 10q-6 5-3 13m2 21-5 6m-12-2q0-4 6-9m14 42q-1-4-4-6" stroke="#fff9a5" fill="none" stroke-width=".9"/>
+  </g>
+</svg>

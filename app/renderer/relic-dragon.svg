@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="132" viewBox="0 0 160 132">
+  <defs>
+    <linearGradient id="amber" x1=".1" y1="0" x2=".8" y2=".95">
+      <stop stop-color="#fff8af"/><stop offset=".15" stop-color="#f7bd3e"/>
+      <stop offset=".31" stop-color="#994304"/><stop offset=".5" stop-color="#ffc632"/>
+      <stop offset=".62" stop-color="#ffe075"/><stop offset=".8" stop-color="#c05a03"/>
+      <stop offset="1" stop-color="#743305"/>
+    </linearGradient>
+    <linearGradient id="spine" x1=".05" y1=".04" x2=".92" y2=".34">
+      <stop stop-color="#ffdd62"/><stop offset=".17" stop-color="#f29003"/>
+      <stop offset=".36" stop-color="#883d07"/><stop offset=".61" stop-color="#ef9c13"/>
+      <stop offset=".77" stop-color="#fff293"/><stop offset="1" stop-color="#af560b"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1=".11" y1="0" x2=".3" y2="1">
+      <stop stop-color="#fff6ad"/><stop offset=".21" stop-color="#ffcb41"/>
+      <stop offset=".57" stop-color="#c46806"/><stop offset=".8" stop-color="#783407"/>
+      <stop offset="1" stop-color="#502104"/>
+    </linearGradient>
+    <linearGradient id="crest" x1=".19" y1=".06" x2=".85" y2=".89">
+      <stop stop-color="#ffed90"/><stop offset=".42" stop-color="#ffaf19"/>
+      <stop offset=".69" stop-color="#ab4a01"/><stop offset="1" stop-color="#ffdf6b"/>
+    </linearGradient>
+    <linearGradient id="plate" x2=".75" y2=".32">
+      <stop stop-color="#823604"/><stop offset=".46" stop-color="#ffbe2f"/>
+      <stop offset=".81" stop-color="#ffdd54"/><stop offset="1" stop-color="#9c4b09"/>
+    </linearGradient>
+    <path id="scale" d="M0 1Q5 3 9 0 8 7 2 9L0 1Z" fill="url(#leaf)" stroke="#5d2d08" stroke-width=".8"/>
+    <path id="claw" d="M0 0l3.5-3.2Q13-1 12 8l-2 5q-1-6-4-7Z" fill="url(#amber)" stroke="#391804" stroke-width="1.2"/>
+  </defs>
+  <g stroke="#3c1a04" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- The outside silhouette is a tapering coil, with three bronze fins. -->
+    <path d="M72 17Q29 8 13 41L2 49l11-2Q1 57 6 79l6-9-2 12 7-2q0 17 14 26l-2-11 16 17L57 90Z" fill="#4d2309"/>
+    <path d="M38 25Q16 32 2 52q12-9 21-5C13 50 7 61 6 78q7-10 14-9c-5 15 1 25 11 36q-3-12 5-21L53 40Z" fill="url(#spine)"/>
+    <path d="M54 18C26 25 12 37 8 61q19-16 21-13-18 13-15 33 7-12 16-12l1-15Z" fill="url(#leaf)" stroke-width="1"/>
+    <path d="M15 50Q28 30 40 31L27 47 25 42ZM20 69l8-9-2 6-3-1Zm6 17 4 9-1-8Z" fill="#843802" stroke="none"/>
+    <path d="M5 48q14-16 30-21M8 70q2-11 13-19M22 79q0 10 4 14" fill="none" stroke="#ffdd70" stroke-width="1.4"/>
+    <!-- Tail curves into the bottom rail. -->
+    <path d="M42 79q0 27 37 28l32-4c17-1 24 10 35 3l10-8-5 10-10 6 7-1c-9 9-22 3-35 1l-29 2C51 119 24 99 24 69Z" fill="url(#amber)"/>
+    <path d="M43 94c10 13 23 21 43 18s32-9 43-4 16 4 22-2m-35 5q11 0 19 5" stroke="#713506" fill="none" stroke-width="1.1"/>
+    <path d="M107 104q8-4 15 0l-2 2 10 4q-7-10-13-11l4 4-11-2Z" fill="url(#leaf)" stroke-width=".9"/>
+    <path d="M57 108q14 5 32 2t30-3m15 5q6 1 12-3" fill="none" stroke="#ffea85" stroke-width="1.2"/>
+    <!-- Arched neck. -->
+    <path d="M82 17Q55 6 31 30C13 50 15 77 28 94q8 12 29 18l-7-10C33 91 31 66 43 50q7-11 27-13l15-11Z" fill="url(#spine)"/>
+    <path d="M70 29Q26 37 30 75q3 24 24 33c-10-12-13-24-11-42q3-27 33-28Z" fill="url(#plate)" stroke-width="1.1"/>
+    <g fill="none" stroke="#713306" stroke-width="1.1">
+      <path d="M58 32l6 6m-14-2 6 5m-13 0 6 5m-12 2 8 4m-11 3 9 3m-12 4 11 2m-12 5 11 2m-11 5h11m-9 7 10-1m-6 8 8-2m-4 8 6-3"/>
+    </g>
+    <path d="M72 24Q38 25 27 52t9 45M58 37Q42 44 40 62" fill="none" stroke="#703104" stroke-width="1.1"/>
+    <g>
+      <use href="#scale" transform="translate(22 71) rotate(18)"/>
+      <use href="#scale" transform="translate(21 63) rotate(8)"/>
+      <use href="#scale" transform="translate(22 55) rotate(-6)"/>
+      <use href="#scale" transform="translate(24 47) rotate(-3)"/>
+      <use href="#scale" transform="translate(28 39) rotate(11)"/>
+      <use href="#scale" transform="translate(34 33) rotate(19)"/>
+      <use href="#scale" transform="translate(40 29) rotate(32)"/>
+      <use href="#scale" transform="translate(46 24) rotate(37)"/>
+      <use href="#scale" transform="translate(53 21) rotate(42)"/>
+    </g>
+    <path d="M27 83Q12 53 36 28l-6 1q6-7 20-10l-6-3q13-1 25 5" stroke="#ffe478" stroke-width="1.4" fill="none"/>
+    <!-- Back-swept horns, crown and cheek plates. -->
+    <path d="M78 17C70 8 52 12 45 2q1 10 17 16l4 4Z" fill="url(#amber)"/>
+    <path d="M82 18Q72 7 64 3l2 8-11-2 5 6-16-6q0 5 9 10l-18 1q3 5 17 7L39 34l14-1-5 6 22-3Z" fill="url(#leaf)"/>
+    <path d="M47 21l16 5-10 3 19 1-9 4" fill="none" stroke="#8a3a02" stroke-width="2"/>
+    <path d="M86 20Q79 11 70 12l-5 6-12-2q3 6 12 10l-13 4 16 1-7 6 15-3 7 4 8-2 8 2 10-6-3-8-9 1-7-7 1-4Z" fill="url(#crest)"/>
+    <path d="M82 17Q70 15 62 9 70 25 81 21M82 26L63 27l14 3-6 3 12 2" fill="url(#amber)" stroke-width="1"/>
+    <path d="M78 21l7 2 10-1-6 7-8-1Z" fill="#411600" stroke-width=".8"/>
+    <path d="M83 24l7 .7-3 2-3-.4Z" fill="#ff3c0c" stroke="none"/>
+    <path d="M84 24.4l3.9.6-2.5 1Z" fill="#fffcad" stroke="none"/>
+    <path d="M73 17q5 5 15 4l7-4-6 7-9-1Z" fill="url(#leaf)" stroke-width=".9"/>
+    <path d="M106 30q1 0 3-3l1 6-10 3-9-1-9-4q4 11 16 11l5-2-9-1-5-5" fill="#381308" stroke-width="1"/>
+    <path d="M85 33q7 8 20 6l-6 4q-9 0-17-6l-5 1 2-4Z" fill="url(#leaf)" stroke-width="1.1"/>
+    <path d="M95 34l4 1-2 4Zm8-1 4-1-2 5Z" fill="#fff6a7" stroke-width=".7"/>
+    <path d="M99 26l6 1-4 2-4-1Z" fill="#5d2403" stroke-width=".7"/>
+    <path d="M46 4q4 6 13 7m9 6 7 2m4 1 8 1m7 5 2 3 4 1m-21 2-4-1m12 7 5 3" fill="none" stroke="#fff3a5" stroke-width="1.2"/>
+    <path d="M99 31q11 0 16-8t13-5m-22 12q11-3 16 0" fill="none" stroke="#c98627" stroke-width="1.2"/>
+    <!-- One talon anchors the lower rail. -->
+    <path d="M38 85q6 15 20 13l6 4-3 9-10 5-13-5 6-1-10-6 7 1-8-9Z" fill="url(#leaf)" stroke-width="1.2"/>
+    <path d="M39 92q4 9 15 10l-5 3 9 1-7 5" fill="none" stroke="#ffd968" stroke-width="1.1"/>
+    <use href="#claw" transform="translate(67 103) rotate(5) scale(.9)"/>
+    <use href="#claw" transform="translate(60 105) rotate(21) scale(1.05)"/>
+    <use href="#claw" transform="translate(53 107) rotate(33) scale(.81)"/>
+    <path d="M56 105l9-5 8 2-4 3-7-1Z" fill="url(#amber)" stroke-width=".9"/>
+  </g>
+</svg>

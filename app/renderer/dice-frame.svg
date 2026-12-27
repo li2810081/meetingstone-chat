@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340" height="88" viewBox="0 0 340 88">
+  <title>锻铁嵌铜边框</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2=".12" y2="1">
+      <stop stop-color="#eccca1"/><stop offset=".06" stop-color="#958474"/>
+      <stop offset=".15" stop-color="#58585a"/><stop offset=".44" stop-color="#82786c"/>
+      <stop offset=".72" stop-color="#564e4d"/><stop offset="1" stop-color="#232126"/>
+    </linearGradient>
+    <linearGradient id="steel" x2=".15" y2="1">
+      <stop stop-color="#b6ada3"/><stop offset=".2" stop-color="#685f54"/>
+      <stop offset=".46" stop-color="#413f40"/><stop offset=".7" stop-color="#766b61"/>
+      <stop offset="1" stop-color="#8f8373"/>
+    </linearGradient>
+    <linearGradient id="chine" x2="0" y2="1">
+      <stop stop-color="#221a18"/><stop offset=".04" stop-color="#110f11"/>
+      <stop offset=".5" stop-color="#29252a"/><stop offset=".94" stop-color="#151216"/>
+      <stop offset="1" stop-color="#635850"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2=".65" y2="1">
+      <stop stop-color="#f9de99"/><stop offset=".17" stop-color="#96633a"/>
+      <stop offset=".46" stop-color="#50341f"/><stop offset=".85" stop-color="#8e6437"/>
+      <stop offset="1" stop-color="#b6925c"/>
+    </linearGradient>
+    <radialGradient id="stud" cx=".36" cy=".2" r=".65">
+      <stop stop-color="#fff5d0"/><stop offset=".24" stop-color="#cca36a"/>
+      <stop offset=".72" stop-color="#775032"/><stop offset="1" stop-color="#261b13"/>
+    </radialGradient>
+    <radialGradient id="ember" cx=".2" cy=".4" r=".8">
+      <stop stop-color="#6b381f" stop-opacity=".3"/><stop offset="1" stop-color="#0d0914" stop-opacity=".45"/>
+    </radialGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" numOctaves="3" baseFrequency=".34 .49" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <g id="clasp">
+      <path d="M3 17V9l6-6h21l-6 3H12l-5 5v5l-2 5Z" stroke="#211915" stroke-linejoin="round" fill="url(#steel)"/>
+      <path d="M4 12V9l5-5h13M7 16v-5l5-5" fill="none" stroke="#d0bd9c" stroke-width=".85"/>
+      <circle cx="8" cy="8" r="2.8" fill="url(#stud)" stroke="#1a1411" stroke-width=".8"/>
+    </g>
+    <path id="shell" d="M3 9 9 3H324L337 14V78L330 85H9L3 79Z"/>
+  </defs>
+  <use xlink:href="#shell" fill="#040304" stroke="#050405" stroke-width="4" stroke-linejoin="round"/>
+  <use xlink:href="#shell" fill="url(#rim)" stroke="#494039" stroke-linejoin="round"/>
+  <path d="M4 10 10 4H320L333 15V76L329 81H11L5 77Z" fill="#171619"/>
+  <path d="M6 11 11 6H324L333 15V77L328 82H11L6 77Z" fill="url(#chine)" stroke="url(#steel)" stroke-width="1.4"/>
+  <path d="M8 12 13 8H325L332 15V75L327 80H13L8 75Z" fill="url(#ember)" stroke="#0a0809"/>
+  <path d="M22 3H303M7 16v56M17 82h305" stroke="#d5c8b0" stroke-width=".7" opacity=".7"/>
+  <path d="M12 9H317M12 79H325" stroke="#e0c27f" stroke-opacity=".21"/>
+  <path d="M10 13h57l4 5v38l-5 5H12Z" fill="#09090b" stroke="#443c38"/>
+  <path d="M68 14H242l4 4V54l-5 5H68Z" fill="#0d0c0e" stroke="#3e372f"/>
+  <path d="M69 16H241l3 3v34l-4 4H69Z" fill="#141014" fill-opacity=".85" stroke="#09080a"/>
+  <path d="M74 18H239l2 2M75 55h164l2-2" stroke="#94703c" stroke-opacity=".22" fill="none"/>
+  <path d="M250 13v24l-3 7 3 7v24M251 13v24l3 7-3 7v24" stroke="url(#copper)" fill="none" opacity=".56"/>
+  <path d="M303 41q-4 8 5 10t2-7q-1 5 4 8 7-5 7-9 4-6-2-7-3 0-2 4 7-2 5 8-1 6-10 10l-5 7 8 7 9-13 3-13" stroke="#ab8d5e" fill="none" opacity=".22"/>
+  <path d="m307 54 7 3-2 6-7 5 2-6Z M317 63l5-7 3-2-2 8-7 7Z" fill="#bc9658" opacity=".14"/>
+  <path d="M4 11 11 4H325l9 13v58l-6 8H10l-6-7Z" filter="url(#grain)" opacity=".135"/>
+  <use xlink:href="#clasp"/>
+  <use xlink:href="#clasp" transform="translate(0 88) scale(1 -1)"/>
+  <use xlink:href="#clasp" transform="translate(340 88) scale(-1 -1)"/>
+  <path d="M299 3h30l8 8v24l-5-4v-9l-17-14h-10Z" fill="url(#steel)" stroke="#231c1a"/>
+  <path d="M301 4h27l8 8v12" stroke="#c1b398" fill="none"/>
+</svg>

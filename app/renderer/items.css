@@ -1,0 +1,52 @@
+#prank,#pick-prank,#drop{font-size:13px;white-space:nowrap;padding:1px 4px;line-height:23px;color:#ff932b;text-shadow:0 1px 1px #000}
+#prank{font-weight:bold;color:#ffac44}
+#prank:hover,#drop:hover,#pick-prank:hover,.loot-link:hover{color:#ffe59c}
+#drop{color:#ffc760}
+#roll,#actions,#reply{white-space:nowrap;padding:2px 5px}
+#keyhint{display:none}
+#commands,#faces,#gifts{bottom:76px;max-height:calc(100vh - 135px)}
+#gifts{width:340px;left:2px;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:14px;background:var(--marble);color:#ff932b}
+#gifts button{display:flex;gap:6px;justify-content:flex-start;font-size:12px;white-space:nowrap;padding:3px}
+#gifts .treasure{width:30px;height:30px}
+#dropper{width:414px;padding:21px 25px 20px}
+#dropper:after,#item-detail:after{border-image-source:var(--bronze);border-width:21px}
+#dropper h2{color:#ff941d;margin:0 0 13px;font-size:17px}
+#loot-icons{display:flex;gap:5px;justify-content:space-between}
+.treasure{border:1px solid #cd752c;background:radial-gradient(#502608,#110a07);height:43px;width:43px;border-radius:4px;vertical-align:middle}
+#loot-icons [aria-pressed=true] .treasure,#loot-icons button:hover .treasure{border-color:#ffdc76;box-shadow:0 0 10px #ff870b81;outline:1px solid #ff9912}
+#loot-form label{display:flex;gap:10px;align-items:center;margin:12px 0;color:#dfcc92;font-size:13px}
+#loot-form input{background:#050504;border:1px solid #716852;color:white;padding:6px 8px;flex:1;min-width:0}
+#loot-form input:focus{border-color:#f2bf4d}
+#loot-form #loot-name{color:#ff921d}
+#loot-form #loot-note{color:#64d467}
+.rules{font-size:12px;color:#bdb094;line-height:1.55}
+#loot-form .dialog-actions{margin-top:11px}
+#drop-cancel{color:#e8ce99;padding:0 8px}
+#item-detail{padding:24px;width:360px;max-height:95vh}
+#item-close{position:absolute;right:12px;top:10px;width:22px;height:22px;background:url(assets/nf-close-up.png) center/100% 100% no-repeat;z-index:6}
+.loot-head{display:flex;gap:10px;align-items:center;padding:0 15px 0 0;overflow-wrap:anywhere}
+.orange,.loot-link{color:#ff8c13}
+.loot-link{font-size:14px;display:inline;text-align:left;overflow-wrap:anywhere;white-space:normal}
+.loot-link:hover{text-decoration:underline}
+.item-kind{font-size:12px;color:#f4dcaf}
+#item-detail .effect{color:#45e141;margin:10px 0;line-height:1.5;overflow-wrap:anywhere}
+#item-detail .rule-title{font-weight:bold;color:#efce72}
+.results{margin:7px 0;font-size:12px;overflow:auto;max-height:161px;scrollbar-color:#735f4b #111}
+.result-line{display:grid;grid-template-columns:1.25fr 40px 1fr;gap:6px;align-items:center;padding:3px 6px}
+.result-line span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.result-line b{text-align:right}
+.winner{background:#93712040;color:var(--gold)}
+
+.loot-meta,.loot-actions{display:flex;gap:8px;align-items:center;font-size:12px;color:#ccbfa7;justify-content:space-between;margin-top:4px}
+.vote{font-size:13px;flex:1;height:25px;font-weight:bold;color:#ffdb49;background:url(assets/nf-panel-btn-left.png) left center/12px 100% no-repeat,url(assets/nf-panel-btn-right.png) right center/12px 100% no-repeat,url(assets/nf-panel-btn-mid.png) center/calc(100% - 23px) 100% no-repeat}
+.vote:hover{filter:brightness(1.32)}
+.pass{color:#e4dac7}
+.loot-inspect{color:#fff2c9;white-space:nowrap;text-decoration:underline}
+.gift-line{color:#ffd987}
+.overlay #dropper{padding:13px 22px}
+.overlay #dropper h2{font-size:16px;margin:0 0 7px}
+.overlay #loot-form label{margin:7px 0}
+.overlay #item-detail .results{max-height:85px}
+.overlay #item-detail{padding:16px 24px}
+.overlay #item-detail .effect{margin:5px 0}
+.overlay .loot-actions{margin:2px 0}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'">
+<title>集合石</title>
+<link rel="stylesheet" href="gear.css">
+<link rel="stylesheet" href="surprise.css">
+<script defer src="collection.js"></script>
+<script defer src="gear.js"></script>
+<script defer src="surprise.js"></script>
+</head>
+<body>
+<main id="stage" hidden>
+ <div class="halo" aria-hidden="true"></div>
+ <div id="zone">
+  <button id="take" type="button" aria-label="收下传说物品并关闭" aria-describedby="details">
+   <span class="frame"><img id="art" alt="" draggable="false"></span>
+   <span class="text">
+    <b>传说物品！</b>
+    <strong id="item"></strong>
+   </span>
+   <img class="dragon" src="relic-dragon.svg" alt="" draggable="false">
+   <span class="glint" aria-hidden="true"></span>
+  </button>
+  <div id="bridge" hidden></div>
+  <div id="details" hidden></div>
+ </div>
+ <div id="sparks" aria-hidden="true"></div>
+</main>
+</body>
+</html>

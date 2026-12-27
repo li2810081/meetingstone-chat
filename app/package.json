@@ -1,15 +1,16 @@
 {
   "name": "meetingstone-chat",
-  "productName": "MeetingStone Chat",
-  "version": "0.2.0",
-  "description": "集合石 · 魔兽风透明聊天悬浮窗（Electron）—— 局域网 + 公共中继加密房间",
+  "productName": "集合石私聊",
+  "version": "0.5.0",
+  "description": "集合石 · 单房间私密聊天与桌面悬浮窗",
   "main": "main.js",
   "license": "MIT",
   "scripts": {
-    "build": "esbuild src/roomStack.ts --bundle --platform=node --format=cjs --outfile=room-stack.cjs --external:electron",
+    "build": "node native/build.cjs && esbuild src/roomStack.ts --bundle --platform=node --format=cjs --outfile=room-stack.cjs --external:electron",
     "start": "npm run build && electron .",
-    "selftest": "npm run build && electron . --selftest",
-    "dist": "npm run build && electron-builder --win nsis --x64"
+    "dist": "npm run build && electron-builder --win portable --x64",
+    "test": "npm run build && node --test test/room-loopback.cjs test/loot.cjs test/wheel.cjs test/custom.cjs",
+    "test:ui": "npm run build && node test/ui.cjs"
   },
   "dependencies": {
     "@noble/secp256k1": "3.2.0",
@@ -22,8 +23,8 @@
   },
   "author": "li2810081",
   "build": {
-    "appId": "com.meetingstone.chat",
-    "productName": "MeetingStone Chat",
+    "appId": "com.meetingstone.privatechat",
+    "productName": "集合石私聊",
     "directories": {
       "output": "dist",
       "buildResources": "build"
@@ -32,25 +33,54 @@
       "main.js",
       "preload.js",
       "room-stack.cjs",
-      "renderer/**/*"
+      "renderer/index.html",
+      "renderer/tavern.css",
+      "renderer/assets/*",
+      "renderer/mark.*",
+      "renderer/desk.css",
+      "renderer/stone.js",
+      "renderer/stone.css",
+      "renderer/items.js",
+      "renderer/forge.*",
+      "renderer/items.css",
+      "renderer/item-*.svg",
+      "loot.js",
+      "trial.js",
+      "wheel-controller.js",
+      "renderer/wheel*",
+      "renderer/echo.*",
+      "renderer/surprise.*",
+      "renderer/collection.js",
+      "renderer/gear.*",
+      "renderer/dice*",
+      "renderer/relic-*.svg",
+      "renderer/whisper.css"
     ],
     "win": {
       "target": [
-        {
-          "target": "nsis",
-          "arch": [
-            "x64"
-          ]
-        }
+        "portable"
       ],
-      "icon": "build/icon.ico"
+      "icon": "build/icon.ico",
+      "artifactName": "MeetingStone-Private-${version}.${ext}"
     },
-    "nsis": {
-      "oneClick": false,
-      "allowToChangeInstallationDirectory": true,
-      "createDesktopShortcut": true,
-      "shortcutName": "集合石聊天",
-      "artifactName": "MeetingStone-Chat-Setup-${version}.exe"
-    }
+    "extraResources": [
+      { "from":"build/WheelRelease.exe", "to":"WheelRelease.exe" },
+      {
+        "from": "../THIRD_PARTY_LICENSES.md",
+        "to": "THIRD_PARTY_LICENSES.md"
+      },
+      {
+        "from": "../LICENSE",
+        "to": "LICENSE-APP.txt"
+      },
+      {
+        "from": "../NOTICE.md",
+        "to": "NOTICE.md"
+      }
+    ],
+    "electronLanguages": [
+      "zh-CN",
+      "en-US"
+    ]
   }
 }

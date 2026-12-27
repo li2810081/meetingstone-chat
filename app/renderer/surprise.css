@@ -1,0 +1,83 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;overflow:hidden;background:transparent;user-select:none}
+/* The native window grows to its right. These coordinates stay fixed. */
+#stage{position:absolute;left:0;top:0;width:390px;height:160px;animation:arrive .2s ease-out both}
+#stage.leaving{animation:depart 1.5s linear both}
+#zone{position:absolute;left:22px;top:28px;width:345px;height:104px}
+#take{
+ position:absolute;inset:0;display:block;padding:0;margin:0;border:0;outline:none;
+ cursor:pointer;text-align:left;text-shadow:1px 1px 1px #000,0 1px 3px #000;
+ background:url(relic-bar.svg) no-repeat center/100% 100%;
+ filter:drop-shadow(0 2px 2px #190b02ce) drop-shadow(0 0 5px #ff730044);
+}
+#take>*{pointer-events:none}
+.dragon{position:absolute;left:-15px;top:-14px;width:160px;height:132px;filter:drop-shadow(.8px 1.5px 1px #1d0902cc)}
+.frame{
+ position:absolute;left:35px;top:26px;width:52px;height:52px;display:grid;place-items:center;
+ background:radial-gradient(ellipse at 47% 63%,#b4470a,#401804 58%,#130c0a 88%);
+ border:2px solid #fc9025;border-radius:5px;
+ box-shadow:0 0 0 1px #3c1300,0 0 0 2.5px #b26b20,0 0 10px 2px #ff78098a,inset 1px 1px 3px 1px #170802;
+}
+.frame:before{
+ position:absolute;content:"";inset:1px;border-radius:3px;
+ background:repeating-conic-gradient(from 5deg at 50% 53%,#f4770d33 0deg,transparent 11deg,transparent 29deg)
+}
+#art{position:relative;width:46px;height:46px}
+.text{
+ position:absolute;left:99px;top:20px;display:grid;width:204px;grid-template-rows:30px 33px;
+ font-family:"Microsoft YaHei","Microsoft YaHei UI",sans-serif;
+}
+.text b{font-size:15px;font-weight:500;line-height:28px;letter-spacing:.75px;color:#ffdd6b}
+#item{color:#ff8816;line-height:33px;font-size:17px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#take:hover .frame{border-color:#ffea97;filter:brightness(1.15)}
+#bridge{position:absolute;left:344px;top:1px;width:28px;height:102px}
+#details{position:absolute;left:369px;top:-20px}
+.halo,#sparks,.glint{pointer-events:none}
+.halo{
+ position:absolute;inset:0;
+ background:radial-gradient(ellipse 78px 79px at 83px 80px,#fff19168 0%,#ffaf0d96 44%,#ff66004a 68%,transparent 100%),
+ radial-gradient(ellipse 183px 64px at 190px 80px,#f97d00ad 5%,#ff810034 69%,transparent 100%);
+}
+.halo:before,.halo:after{
+ content:"";position:absolute;left:18px;top:15px;width:128px;height:128px;border-radius:50%;
+ background:conic-gradient(from -12deg,transparent 0%,#ffc33297 19%,#ffed9fac 24%,transparent 43%,#ff990568 60%,#ffbd4844 74%,transparent 98%);
+ mask:radial-gradient(circle closest-side,transparent 84%,#0006 93%,#000 96%,transparent 100%);
+ animation:orbit 6s linear infinite;
+}
+.halo:after{inset:9px auto auto 12px;width:140px;height:140px;animation-direction:reverse;animation-duration:10s;opacity:.58}
+.glint{position:absolute;inset:13px 20px 13px 20px;overflow:hidden;border-radius:4px;mix-blend-mode:screen}
+.glint:after{
+ position:absolute;content:"";width:120px;inset:0 auto 0 -145px;transform:skewX(-23deg);
+ background:linear-gradient(90deg,transparent,#ffb81226 27%,#fff4a592 45%,#fff7ca7f 53%,#ffd5522a 64%,transparent);
+ animation:sweep 1.12s ease-out .12s both;
+}
+#sparks{position:absolute;inset:0;overflow:hidden}
+#sparks i{
+ position:absolute;width:var(--size);height:var(--size);margin:calc(var(--size) * -.5);
+ opacity:0;background:#ffe089;box-shadow:0 0 3px 1px #ff9c1a,0 0 9px 2px #ff5d00a8;border-radius:50%;
+ animation:ember var(--period) var(--delay) ease-in-out infinite;
+}
+#sparks i.flare{background:#fffbd4;box-shadow:0 0 4px 2px #ffe570,0 0 12px 4px #ff7d00;animation-name:flare}
+#sparks i.flare:before,#sparks i.flare:after{
+ position:absolute;content:"";inset:-7px 0;transform:scaleX(.48);
+ background:linear-gradient(transparent,#fff8be 42%,#fff 50%,#fff5af 58%,transparent);
+}
+#sparks i.flare:after{transform:rotate(90deg) scale(.37,1.4)}
+@keyframes arrive{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:none}}
+@keyframes depart{from{opacity:1}to{opacity:0}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes sweep{from{transform:translateX(0) skewX(-23deg)}to{transform:translateX(466px) skewX(-23deg)}}
+@keyframes ember{
+ 0%{opacity:0;transform:translate(0,5px) scale(.25)}
+ 30%{opacity:.95}58%{opacity:.8}
+ 100%{opacity:0;transform:translate(var(--drift),-19px) scale(.65)}
+}
+@keyframes flare{
+ 0%,53%,100%{opacity:0;transform:scale(.18)}
+ 26%{opacity:1;transform:scale(1)}
+}
+@media(prefers-reduced-motion:reduce){
+ #stage:not(.leaving),.halo:after,.halo:before,.glint:after,#sparks i{animation:none}
+ #sparks i.flare{opacity:.72}
+}

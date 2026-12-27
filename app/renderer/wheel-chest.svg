@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>小队宝箱</title>
+  <defs>
+    <linearGradient id="brass" x2=".65" y2="1">
+      <stop stop-color="#fff6bb"/><stop offset=".24" stop-color="#ffd77a"/>
+      <stop offset=".5" stop-color="#c27a2c"/><stop offset=".7" stop-color="#ffcf65"/>
+      <stop offset="1" stop-color="#935021"/>
+    </linearGradient>
+    <linearGradient id="lagoon" x2=".8" y2="1">
+      <stop stop-color="#67e0d9"/><stop offset=".45" stop-color="#149098"/>
+      <stop offset="1" stop-color="#14385a"/>
+    </linearGradient>
+    <linearGradient id="hide" x2=".8" y2="1">
+      <stop stop-color="#e39548"/><stop offset=".5" stop-color="#a0512a"/>
+      <stop offset="1" stop-color="#572639"/>
+    </linearGradient>
+    <radialGradient id="sunlight">
+      <stop stop-color="#ffffdb"/><stop offset=".5" stop-color="#ffe870"/>
+      <stop offset="1" stop-color="#ef7524"/>
+    </radialGradient>
+  </defs>
+    <g stroke="#341e21" stroke-width="2" stroke-linejoin="round">
+      <path d="M7 31L2 17 8 9l36-6 10 5 5 18-7 12Z" fill="url(#brass)"/>
+      <path d="M8 18l4-5 31-5 5 3 5 15-39 7Z" fill="#402030"/>
+      <path d="M10 19L45 13l4 12-35 5Z" fill="url(#hide)" stroke-width="1.5"/>
+      <path d="M8 31l42-8 12 8-7 14-45-1Z" fill="#713229"/>
+      <path d="M10 33q-1-6 5-6 1-6 8-5 7-8 14 2 7-6 10 0 7-1 8 5l-1 5-32 7Z" fill="url(#sunlight)" stroke="#985328" stroke-width="1.5"/>
+      <path d="M14 31l6-4 3 3 6-8 8 1 1 6 8-4 4 2-3 8-28 3Z" fill="#ed9c30" stroke="#ffef8f" stroke-width="2"/>
+      <path d="M17 25l4-6 6-1 5 5-5 10Z" fill="url(#lagoon)" stroke-width="1.5"/>
+      <path d="M24 30l-3-8 6-2" fill="none" stroke="#a4f5ff"/>
+      <path d="M6 30l15 7 40-7-2 23-40 8L6 52Z" fill="url(#hide)"/>
+      <path d="M6 30l15 7-2 24-13-9Z" fill="#784032"/>
+      <path d="M8 42l13 6 38-7M8 48l13 6 38-7" fill="none" stroke="#552637" stroke-width="1.4"/>
+      <path d="M5 29l16 7 41-7v6l-4 1-1 12 3-1v6l-41 8-14-9v-6l3 2V36l-3-2Zm9 11v11l4 3V42Zm11 2-1 12 27-5 1-12Z" fill-rule="evenodd" fill="url(#brass)" stroke-width="1.5"/>
+      <path d="M32 36l13-2-1 10-6 5-6-3Z" fill="#ffdc7d"/>
+      <path d="M36 42q-2-4 2-5 4 0 2 4l1 3-5 1Z" fill="#472430" stroke="none"/>
+      <path d="M24 38l6-1m17-3 11-2" stroke="#fff7b1" stroke-linecap="round"/>
+    </g>
+    <path fill="#fff9c5" d="M37 7l2 9 8 2-8 2-2 9-2-9-8-2 8-2ZM10 17l1.5 5L16 23l-4.5 1L10 29l-1.5-5L4 23l4.5-1Z"/>
+</svg>

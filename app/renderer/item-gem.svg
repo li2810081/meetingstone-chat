@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>暮光水晶</title>
+  <defs>
+    <linearGradient id="crystal" x2=".5" y2="1">
+      <stop stop-color="#ffdaff"/><stop offset=".41" stop-color="#c896ff"/>
+      <stop offset=".68" stop-color="#a662ed"/><stop offset="1" stop-color="#5d39cc"/>
+    </linearGradient>
+    <linearGradient id="amethyst" x2=".2" y2="1">
+      <stop stop-color="#ac5de2"/><stop offset=".53" stop-color="#5226ab"/>
+      <stop offset="1" stop-color="#3a216f"/>
+    </linearGradient>
+    <filter id="shade" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx=".7" dy="1.3" stdDeviation="1.1" flood-color="#160b1b" flood-opacity=".85"/>
+    </filter>
+  </defs>
+  <g filter="url(#shade)">
+    <g transform="rotate(19 32 32)" stroke="#38203d" stroke-width="2.4" stroke-linejoin="round">
+      <path d="M11 20L26 3l17 3 12 18-3 17-22 20-19-17Z" fill="#9155db"/>
+      <g stroke="#542b87" stroke-width="1.2">
+        <path d="M11 20L26 3l2 11-9 11Z" fill="#eed5ff"/>
+        <path d="M26 3l17 3-4 10-11-2Z" fill="#c687f6"/>
+        <path d="M43 6l12 18-10 4-6-12Z" fill="#7841ba"/>
+        <path d="M19 25l9-11 11 2 6 12-7 13-15-1Z" fill="url(#crystal)"/>
+        <path d="M11 20l8 5 4 15-12 4Z" fill="url(#crystal)"/>
+        <path d="M11 44l12-4 7 21Z" fill="#6931a0"/>
+        <path d="M23 40l15 1-8 20Z" fill="url(#amethyst)"/>
+        <path d="M38 41l14 0-22 20Z" fill="#422583"/>
+        <path d="M45 28l10-4-3 17H38Z" fill="url(#amethyst)"/>
+      </g>
+      <path d="M21 26l8-11 10 2-17 15Zm5 10 14-15 2 4-13 12Z" fill="#dbbcff" stroke="none"/>
+      <path d="M14 20l10-12m-3 16 7-9 9 1m-12 24 6 15" fill="none" stroke="#fff3ff" stroke-linecap="round"/>
+    </g>
+    <path fill="#fff5de" d="M19 5l2 9 9 2-9 2-2 9-2-9-9-2 9-2ZM49 36l1.5 6 6 1.5-6 1.5-1.5 6-1.5-6-6-1.5 6-1.5Z"/>
+  </g>
+</svg>

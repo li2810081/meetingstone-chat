@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="40" viewBox="0 0 52 40">
+  <title>铸有三尖冠的金币</title>
+  <defs>
+    <linearGradient id="edge" x1="0" y1=".4" x2="1" y2=".5">
+      <stop stop-color="#8a3c02"/><stop offset=".1" stop-color="#ffd543"/><stop offset=".27" stop-color="#ad5003"/>
+      <stop offset=".48" stop-color="#f68f05"/><stop offset=".72" stop-color="#9f4306"/><stop offset=".94" stop-color="#683307"/><stop offset="1" stop-color="#e08c0e"/>
+    </linearGradient>
+    <linearGradient id="lip" x1=".1" y1="0" x2=".95" y2=".88">
+      <stop stop-color="#fff8b5"/><stop offset=".15" stop-color="#ffe93c"/><stop offset=".35" stop-color="#ffbc04"/>
+      <stop offset=".71" stop-color="#e38b00"/><stop offset=".9" stop-color="#ffd637"/><stop offset="1" stop-color="#9e4400"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".38" cy=".48" r=".65">
+      <stop stop-color="#ffda13"/><stop offset=".76" stop-color="#fa9900"/><stop offset="1" stop-color="#9a4502"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="26" cy="31" rx="20" ry="4.5" fill="#070506" opacity=".85"/>
+  <g transform="rotate(-14 26 20)" stroke-linejoin="round">
+    <path d="M5 17a21 13 0 0 1 42 0v5a21 13 0 1 1-42 0Z" fill="url(#edge)" stroke="#201003" stroke-width="2.4"/>
+    <path d="M6 20v4m2-1v5m3-3v5m4-3v5m4.5-4v5.3m4.5-4.6V34m5-5.4v5m5-6v5m4-7v5m4-8v5m3-8v5" stroke="#7c3402" stroke-width="1.3"/>
+    <ellipse cx="26" cy="17" rx="21" ry="13" fill="url(#lip)" stroke="#8a3b02" stroke-width="1.3"/>
+    <ellipse cx="26" cy="17" rx="18.5" ry="10.5" stroke="#fff478" stroke-width=".8" fill="none"/>
+    <ellipse cx="26" cy="17" rx="16.7" ry="9.1" fill="url(#face)" stroke="#aa5704" stroke-width="1.3"/>
+    <path d="M10 17c1 10 30 14 32-1M6 16C6 6 23 4 29 5" stroke="#fff99a" stroke-width="1.5" fill="none"/>
+    <path d="m15 14 7 3 5-6 4 6 7-3-5 8H19Z" fill="#b05202" stroke="#ffcf13" stroke-width="1.3"/>
+    <path d="m15 13 7 2.5 4-6 4.7 6L37 13l-4.6 7H19Z" fill="url(#lip)" stroke="#df7800" stroke-width=".8"/>
+    <path d="m16 13 6.6 2.9L26 10l4.7 5.9L36 13M20 20h12" stroke="#fff687" stroke-linecap="round" fill="none"/>
+    <path d="m26 14 2 2.5-2 2-2-2Z" fill="#f37a00"/>
+    <path d="M12 13h1.6m-1.6 5h2m25-3h1.5m-3 5h1" stroke="#ffeb5e" stroke-linecap="round"/>
+  </g>
+  <path d="m12 6 .6 5 5 .5-5 .5-.6 5.4-.8-5.4-5-.5 5-.5Z" fill="#fffdec"/>
+</svg>

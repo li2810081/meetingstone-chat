@@ -1,0 +1,113 @@
+/* Window chrome lives at the edges. The chat history stays readable at rest. */
+.practice-links{display:flex;align-items:center;justify-content:center;font-size:13px;gap:20px;margin:4px 0}
+#trial{color:#ffda73;padding-right:17px;border-right:1px solid #776145}
+#trial:hover,#practice-panel button:hover{text-decoration:underline;color:#fff0b2}
+#practice-panel{display:grid;padding:5px 15px 9px;gap:2px;color:#bca98e;font-size:12px;border-bottom:1px solid #483c32}
+#practice-panel button{color:#ffd269;font-size:13px;justify-content:flex-start;line-height:1.85}
+#loot-form #loot-note{border:1px solid #716852;flex:1;min-width:0;min-height:53px;line-height:19px;padding:5px 8px;font-size:13px;background:#050504}
+#loot-form #loot-note:focus{border-color:#f2bf4d}
+#demo{margin:3px auto 2px;min-height:25px;font-size:13px;color:#ff981b;gap:7px}
+#demo img{width:22px;height:22px;border:1px solid #935014;border-radius:3px}
+#demo:hover{color:#ffda73;text-decoration:underline}
+#lobby .privacy{margin:4px 0 0}
+#lobby .entry{margin:auto}
+#lobby .entry-title{margin-bottom:5px}
+#lobby #entry-error:empty{min-height:3px}
+#room .chat{background-color:#08090b}
+#room .channel{height:35px;gap:2px;background:none;border:none;padding:0 10px 0 33px}
+#room .chat-tab{font-size:13px;letter-spacing:0.5px;height:26px;padding:0 14px}
+#room .channel .tools{gap:2px}
+#room .channel-title{margin-left:7px;gap:6px}
+#room .tray-rail{top:46px;z-index:1;left:9px;gap:4px}
+#room #messages{margin:0 6px 0 35px;padding:6px 10px 6px 6px;scrollbar-color:#80715677 transparent}
+#room #messages:before{flex-shrink:0}
+#messages :is(.message,.loot-entry,.system-first,.start-log){font-size:15px;line-height:1.54;margin-bottom:1px;flex-shrink:0;max-width:100%;overflow-wrap:anywhere;user-select:text;text-shadow:1px 1px 1px #000,-1px -1px 2px #000,0 1px 3px #000}
+#room .message{color:#aaaaff}
+#messages .message.is-whisper,.whisper-line{color:#ff80ff}
+#messages .message.rolled,#messages .system-first,.start-log{color:#ffff00}
+#messages .message.emote{color:#ff8040}
+#messages .emote .bubble{padding:0}
+#room .message.received,#room .loot-entry,#room .gift-line{color:#00ff00}
+.loot-entry .loot-inspect{display:block;text-decoration:none;text-align:left;color:#ffdd54;white-space:normal;font:inherit;padding:0}
+.loot-entry .loot-inspect:hover{text-decoration:underline}
+.loot-entry .loot-link,.message .loot-link{font:inherit;font-weight:500;color:#ff8000}
+#messages .message-head,.loot-entry,.gift-line,.speaker,.message .bubble{line-height:inherit}
+#messages .message-head{white-space:normal}
+#messages .speaker{white-space:normal;overflow-wrap:anywhere;text-align:left}
+#messages .hint-link{color:#ffab29;font-size:14px}
+#messages .hint-link:hover{color:#fff0a1;text-decoration:underline}
+#messages .tip-line{color:#d2c9b1;font-size:13px;margin-top:4px}
+#quiet{white-space:nowrap;color:#c1b49a;font-size:12px;padding:2px 4px}
+#quiet:hover,#quiet[aria-pressed=true]{color:#ffcf48}
+#room .compose{position:static;margin:0 4px 0 5px;min-height:34px;padding:0 0 3px}
+#start-chat{align-self:flex-start;padding:4px 10px 4px 32px;color:#b9b1a0;font-size:13px;margin-bottom:3px}
+#start-chat:hover{color:#ffe39b}
+#room #draft{background:transparent;height:23px;min-height:23px;line-height:22px;min-width:60px;border:0;outline:0;scrollbar-width:thin;color:#ecedff}
+#prefix{flex-shrink:0}
+#room .speech{min-height:34px}
+#room #preview{align-items:center;justify-content:flex-start;min-height:44px}
+#room #preview:not([hidden]) + #start-chat[hidden] + .speech{display:flex}
+#room #preview:not([hidden]) ~ .speech #draft{display:block}
+#room #newmsg{bottom:48px}
+#room #chat-menu,#room #commands,#room #faces,#room #gifts,#room #player-menu{
+ background:#0e0c0b var(--marble);border-radius:1px;position:absolute;top:38px;left:39px;right:auto;
+ bottom:auto;max-height:calc(100% - 46px);overflow-y:auto;padding:14px;gap:2px;scrollbar-width:thin
+}
+#room #player-menu{position:fixed;max-width:190px;overflow-wrap:anywhere;min-width:142px;z-index:14}
+#player-menu strong{display:block;color:#ffc954;max-width:160px;margin:2px 6px}
+#room #chat-menu{display:grid;grid-template-columns:repeat(2,1fr);width:318px;gap:2px 8px}
+#room #chat-menu button,#player-menu button{display:flex;justify-content:space-between;padding:5px 8px;font:14px/1.5 "Microsoft YaHei UI",sans-serif;color:#ffe18b;width:100%;gap:8px}
+#room #chat-menu small{color:#a99978;font-size:12px}
+#room #chat-menu #pick-prank,#room #chat-menu #prank{margin:0;color:#ff8a15}
+#room #chat-menu button:hover,#room #player-menu button:hover,#room #gifts button:hover,.pop button:hover{background-color:#a77d284f;color:white}
+#room #gifts{width:215px;display:flex;flex-direction:column;align-items:stretch}
+#room #gifts button{flex-shrink:0;line-height:1.25;gap:8px}
+#room #gifts small{font-size:11px;line-height:15px;white-space:nowrap;margin:5px 1px 1px}
+.overlay #room #gifts{top:30px;max-height:calc(100% - 34px)}
+.overlay #room #gifts button{padding:2px 3px}
+.overlay #gifts .treasure{width:25px;height:25px}
+#room .message .bubble .loot-link{color:#ff8000}
+#gifts small{grid-column:1/-1;color:#dac592;margin:5px 6px 0}
+#room #faces{width:254px}
+#room #commands{color:#ffe28c}
+#floating-tip{position:fixed;z-index:30;pointer-events:none}
+#item-detail:has(.gear-tip){padding:21px 23px 17px;width:328px}
+#item-detail .gear-tip{width:100%;font-size:13px}
+#item-detail .source{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#item-detail .primary{flex-shrink:0}
+#item-detail .loot-actions{margin:6px 0}
+#loot-icons .treasure{width:40px;height:40px}
+#room #choices{top:32px;left:157px}
+#back{flex-shrink:0}
+body.overlay{background:linear-gradient(0deg,rgba(3,4,8,.70) 0%,rgba(6,7,10,.37) 52%,rgba(9,10,14,.12) 100%);transition:background-color .28s ease-in}
+body.overlay:is(:hover,.editing,:has(.pop:not([hidden]))){background-color:rgba(10,10,12,.52)}
+body.overlay #room .chat{background:none}
+.overlay #room .channel{padding-left:31px}
+.overlay #room .tray-rail{left:4px;top:38px}
+.overlay #room #messages{padding:0 6px 3px 0;margin-left:35px}
+.overlay #messages :is(.message,.loot-entry,.system-first,.start-log){font-size:14px;line-height:1.55}
+.overlay #room :is(.channel,.tray-rail,#start-chat){opacity:0;transition:opacity .27s}
+.overlay:is(:hover,.editing,:has(.pop:not([hidden]))) #room :is(.channel,.tray-rail,#start-chat){opacity:1}
+.overlay #room .compose{min-height:32px;padding-bottom:0;margin:0 3px}
+.overlay #room .speech{min-height:30px}
+.overlay #room #photo{display:none}
+.overlay #room #chat-menu{top:34px;left:32px}
+.overlay #item-detail .gear-tip{font-size:12px;line-height:1.3}
+.overlay #item-detail .primary{min-height:25px;height:25px}
+.overlay #item-detail:has(.gear-tip){padding:15px 19px}
+.overlay #room #preview{min-height:34px}
+.overlay #room #preview:not([hidden])~.speech #draft{display:block}
+#room #draft::placeholder{color:#cebaa6}
+@media(max-width:740px){.channel-title #presence{display:none}#room .chat-tab{padding:0 11px}}
+@media(prefers-reduced-motion:reduce){body.overlay,body.overlay #room *{transition:none}}
+
+
+#wheel-access{margin:4px 11px 0;border-top:1px solid #52452f;padding-top:9px;text-align:center}
+#wheel-toggle{color:#ffcf56;gap:8px;font-size:13px}
+#wheel-toggle:hover{color:#fff3ca;filter:brightness(1.22)}
+#wheel-toggle img{width:29px;height:24px}
+#wheel-toggle kbd{padding:0 4px;font:12px/18px Consolas,monospace;border:1px solid #8a7454}
+#wheel-note{font-size:11px;display:block;color:#c9ba9b}
+#menu #echo-toggle{padding:4px 0 12px;color:#ffc855}
+#room #practice-panel{padding-top:2px;padding-bottom:4px}
+#room #practice-panel button{line-height:1.55}

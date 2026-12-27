@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+<title>小队物品分配</title>
+<link rel="stylesheet" href="gear.css">
+<link rel="stylesheet" href="dice.css">
+<script defer src="collection.js"></script>
+<script defer src="gear.js"></script>
+<script defer src="dice.js"></script>
+</head>
+<body>
+<main id="items" aria-label="小队物品分配"></main>
+<aside id="peek" role="tooltip" hidden></aside>
+<template id="roll-item">
+  <section class="roll">
+    <button class="equipment" type="button">
+      <span class="slot"><img alt="" draggable="false"></span>
+      <span class="item-name"></span>
+    </button>
+    <progress class="timer" value="60000" max="60000" aria-label="选择剩余时间"></progress>
+    <span class="clock"></span>
+    <button type="button" class="need" data-choice="need" aria-label="需求"></button>
+    <button type="button" class="greed" data-choice="greed" aria-label="贪婪"></button>
+    <button type="button" class="pass" data-choice="pass" aria-label="放弃"></button>
+  </section>
+</template>
+</body>
+</html>

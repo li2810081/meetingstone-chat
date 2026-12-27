@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'">
+ <title>集合石 · 快捷轮盘</title>
+ <link rel="stylesheet" href="wheel.css">
+ <script defer src="collection.js"></script>
+ <script defer src="wheel.js"></script>
+</head>
+<body>
+ <main id="wheel" hidden>
+  <svg class="disk" width="508" height="508" viewBox="-254 -254 508 508" aria-hidden="true">
+   <defs>
+    <radialGradient id="iron" gradientUnits="userSpaceOnUse" r="206" cx="0" cy="0">
+     <stop offset=".31" stop-color="#100f10"/>
+     <stop offset=".58" stop-color="#27282b"/>
+     <stop offset=".81" stop-color="#282627"/>
+     <stop offset=".96" stop-color="#171719"/>
+     <stop offset="1" stop-color="#0e0e10"/>
+    </radialGradient>
+    <radialGradient id="fire" gradientUnits="userSpaceOnUse" r="207" cx="0" cy="0">
+     <stop offset=".28" stop-color="#723209"/>
+     <stop offset=".45" stop-color="#9e490e"/>
+     <stop offset=".66" stop-color="#6e360f"/>
+     <stop offset=".9" stop-color="#68300a"/>
+     <stop offset=".97" stop-color="#aa5c0c"/>
+     <stop offset="1" stop-color="#f4aa3b"/>
+    </radialGradient>
+    <linearGradient id="bevel" x1=".04" y1=".14" x2=".9" y2=".94">
+     <stop stop-color="#a3957a"/><stop offset=".19" stop-color="#494033"/>
+     <stop offset=".58" stop-color="#73624f"/><stop offset=".84" stop-color="#211d1b"/><stop offset="1" stop-color="#796448"/>
+    </linearGradient>
+    <linearGradient id="gild" x1=".08" y1=".17" x2=".73" y2=".94">
+     <stop stop-color="#efc378"/><stop offset=".23" stop-color="#fff3b9"/>
+     <stop offset=".5" stop-color="#d18a34"/><stop offset=".71" stop-color="#7d3e0a"/><stop offset="1" stop-color="#f9c063"/>
+    </linearGradient>
+    <filter id="grit" x="0" y="0" width="100%" height="100%">
+     <feTurbulence type="fractalNoise" baseFrequency=".36 .54" numOctaves="4" seed="4"/>
+     <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="round"><circle r="205"/></clipPath>
+    <pattern id="engraving" width="37" height="44" patternUnits="userSpaceOnUse">
+     <path d="M0 15q7 6 15 2T28 7L37 8m-22 9-7 8 1 9-9 8m28-35 6-7M2 0l-2 2" stroke="#fbdda5" stroke-opacity=".1" stroke-width=".63" fill="none"/>
+     <path d="M0 16q7 6 15 2T28 8L37 9m-22 9-7 8 1 9-9 8m28-35 6-7M2 1l-2 2" stroke="#141012" stroke-width=".9" fill="none"/>
+    </pattern>
+   </defs>
+   <g id="sectors"></g>
+   <g clip-path="url(#round)" pointer-events="none">
+    <circle r="205" fill="url(#engraving)" opacity=".47"/>
+    <circle r="206" filter="url(#grit)" opacity=".18"/>
+   </g>
+   <circle r="65" fill="#17100d" stroke="#0c0907" stroke-width="6"/>
+   <circle r="63.4" fill="#34281c" stroke="url(#gild)" stroke-width="3"/>
+   <circle r="60.5" fill="#15110f" stroke="#070604" stroke-width="2"/>
+   <circle r="59" fill="none" stroke="#99764c" stroke-width="1.4"/>
+   <g id="needle" visibility="hidden">
+    <path d="M-16-62 0-90 16-62 0-56Z" fill="url(#gild)" stroke="#271407" stroke-width="2"/>
+    <path d="M-10-64 0-82 10-64 0-60Z" fill="#653106" stroke="#ffe499" stroke-width=".9"/>
+    <path d="M0-80 6-66 0-63-6-66Z" fill="#ffae20"/>
+    <path d="M0-80V-66H-6Z" fill="#fffbbe"/>
+    <path d="M0-63-6-66H6Z" fill="#c05006"/>
+    <path d="M-15-62-1-88" stroke="#fffbd7" stroke-width="1.1" stroke-linecap="round"/>
+   </g>
+  </svg>
+  <div id="slots"></div>
+  <section id="hub">
+   <span id="hint"></span>
+   <b id="target"></b>
+   <i></i>
+   <strong id="action"></strong>
+  </section>
+ </main>
+ <div id="result" role="status" hidden><span id="badge"></span><span id="message"></span></div>
+</body>
+</html>

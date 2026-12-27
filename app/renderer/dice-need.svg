@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="52" height="40" viewBox="0 0 52 40">
+  <title>两枚象牙色骰子</title>
+  <defs>
+    <linearGradient id="top" x2=".8" y2=".4"><stop stop-color="#fffde8"/><stop offset=".46" stop-color="#fffcf2"/><stop offset="1" stop-color="#ada095"/></linearGradient>
+    <linearGradient id="face" x2=".5" y2="1"><stop stop-color="#fffced"/><stop offset=".6" stop-color="#edddbf"/><stop offset="1" stop-color="#bba488"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#998876"/><stop offset=".36" stop-color="#b8a38c"/><stop offset=".89" stop-color="#706052"/><stop offset="1" stop-color="#372c28"/></linearGradient>
+    <radialGradient id="dimple" r=".53" cx=".4" cy=".24"><stop stop-color="#040302"/><stop offset=".75" stop-color="#32231b"/><stop offset="1" stop-color="#59483a"/></radialGradient>
+    <g id="pip"><circle r="2.1" cy=".42" fill="#fff6e0"/><circle r="1.95" fill="url(#dimple)"/></g>
+    <g id="die" stroke-linejoin="round">
+      <path d="M1 6 10 1q1-1 3 0l15 3q2 .6 2 3l-1 16q-.1 2-2 3l-9 5Q16 32 14 31L1 27q-1-.6-1-3L.2 9Q0 7 1 6Z" fill="#5f5142" stroke="#100b0a" stroke-width="2.4"/>
+      <path d="M1 8q-1-1 2-2l8-5 18 4-11 7Z" fill="url(#top)" stroke="#e1d4ba" stroke-width=".6"/>
+      <path d="M18 12 29 5q1 1 .5 3L28 24l-10 6Z" fill="url(#side)" stroke="#705e4d" stroke-width=".7"/>
+      <path d="M2 7.5 17 11q1 .5 1 3l-.6 15Q17 31 15 30L2 26.6Q.5 26 1 23V9Z" fill="url(#face)" stroke="#c9b899" stroke-width=".7"/>
+      <path d="M2 8 17 11.7 28 5M17.5 11.7 17 28M2 9v12" fill="none" stroke="#fffceb" stroke-width="1.1"/>
+      <path d="m6 5 6-3 7 1.5M1.8 25l5 1m15 1 4-2" fill="none" stroke="#fff2d6" stroke-width=".8"/>
+    </g>
+  </defs>
+  <ellipse cx="26" cy="32" rx="20" ry="5" fill="#070506" opacity=".8"/>
+  <g transform="translate(19 6) rotate(-11) scale(.88)">
+    <use xlink:href="#die"/>
+    <g transform="matrix(.89 .22 0 1 5 13)"><use xlink:href="#pip"/><use xlink:href="#pip" x="10"/><use xlink:href="#pip" y="10"/><use xlink:href="#pip" x="10" y="10"/></g>
+    <g transform="matrix(1 .2 -.5 .6 12 5)"><use xlink:href="#pip"/><use xlink:href="#pip" x="7" y="2"/></g>
+    <ellipse cx="23.5" cy="17" rx="1.5" ry="2.7" fill="#2b2119" transform="rotate(12 23.5 17)"/>
+  </g>
+  <g transform="translate(7 8) rotate(6) scale(.92)">
+    <use xlink:href="#die"/>
+    <g transform="matrix(.93 .23 0 1 5 13)"><use xlink:href="#pip"/><use xlink:href="#pip" x="10"/><use xlink:href="#pip" y="10"/><use xlink:href="#pip" x="10" y="10"/><use xlink:href="#pip" x="5" y="5"/></g>
+    <use xlink:href="#pip" transform="matrix(1.25 .19 -.5 .68 15 6)"/>
+    <g transform="matrix(.63 -.34 -.08 1 21 14)"><use xlink:href="#pip"/><use xlink:href="#pip" x="4" y="5"/><use xlink:href="#pip" x="8" y="10"/></g>
+  </g>
+</svg>

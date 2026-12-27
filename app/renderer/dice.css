@@ -1,0 +1,158 @@
+:root { color-scheme: dark; background: transparent; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  overflow: hidden;
+  user-select: none;
+  background: transparent;
+  font: 14px/1.35 "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  color: #fff;
+  text-shadow: 1px 1px 1px #000;
+}
+#items { width: 340px; }
+.roll {
+  position: relative;
+  width: 340px;
+  height: 88px;
+  background: url("dice-frame.svg") center / 100% 100% no-repeat;
+  --rarity: #ff931e;
+}
+
+.roll button {
+  position: absolute;
+  font: inherit;
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+}
+.roll button:focus-visible { outline: 1px solid #ffe194; outline-offset: 0; }
+.roll .equipment {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  left: 13px;
+  top: 11px;
+  width: 232px;
+  height: 51px;
+  text-align: left;
+}
+.slot {
+  flex: none;
+  width: 51px;
+  height: 51px;
+  display: grid;
+  place-items: center;
+  padding: 2px;
+  border-radius: 5px;
+  border: 1px solid #18120e;
+  background: linear-gradient(150deg,#f6cc74 3%,#8f6125 19%,#4f361d 54%,#9d6734 86%,#d3b68b);
+  box-shadow: 0 1px 1px #78634d,0 -1px 1px #060403;
+}
+.slot img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  border-radius: 3px;
+  border: 1px solid #281c0a;
+  background: radial-gradient(ellipse at center,#64361c,#110f10 68%);
+  box-shadow: inset 0 0 5px #000, inset 0 0 1.5px 1.4px #db8429;
+}
+.item-name {
+  width: 163px;
+  color: var(--rarity);
+  font: 600 15px/20px "Microsoft YaHei UI", sans-serif;
+  text-shadow: 0 1px #080505,1px 1px 1px #070405;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.item-name.long { font-size: 13px; line-height: 18px; }
+.equipment:hover .slot, .equipment:focus-visible .slot { box-shadow: 0 0 8px #e8bb62; }
+.equipment:hover img { filter: brightness(1.15); }
+.equipment:hover .item-name { color: #ffc376; }
+.roll .timer {
+  position: absolute;
+  appearance: none;
+  left: 15px;
+  bottom: 11px;
+  width: 197px;
+  height: 12px;
+  padding: 1px;
+  border: 1px solid #776956;
+  background: #060505;
+  box-shadow: 0 -1px #000,0 1px #322d26,inset 0 0 2px #000;
+}
+.timer::-webkit-progress-bar { background: #110e0c; }
+.timer::-webkit-progress-value {
+  background: linear-gradient(180deg,#fffb9f 0%,#ebd043 23%,#d9b126 48%,#916306 91%,#724205);
+  border-right: 1px solid #fff58a;
+}
+.urgent .timer::-webkit-progress-value {
+  background: linear-gradient(180deg,#ffc489,#ff7f20 20%,#d83915 67%,#992308);
+  border-color: #ffb555;
+}
+.roll .clock {
+  position: absolute;
+  width: 32px;
+  left: 214px;
+  bottom: 10px;
+  font: bold 12px/14px "Segoe UI", sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: #f6da93;
+  text-align: center;
+}
+.urgent .clock { color: #ff9063; }
+.roll [data-choice] {
+  left: 250px;
+  width: 52px;
+  height: 38px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  filter: drop-shadow(1px 2px 1px #050406);
+}
+.roll .need { top: 5px; background-image: url("dice-need.svg"); }
+.roll .greed { top: 45px; background-image: url("dice-greed.svg"); }
+.roll .pass {
+  top: 4px;
+  left: 302px;
+  width: 33px;
+  height: 33px;
+  background-image: url("dice-pass.svg");
+}
+.roll [data-choice]:is(:hover, :focus-visible):not(:disabled) {
+  filter: brightness(1.25) drop-shadow(0 0 4px #eda226) drop-shadow(0 0 1px #fff7ca);
+}
+.roll [data-choice]:active:not(:disabled) { transform: translateY(1px) scale(.95); }
+.roll [data-choice]:disabled { opacity: .58; cursor: default; filter: saturate(.5); }
+#peek {
+  position: absolute;
+  left: 339px;
+  padding: 0 0 0 8px;
+  width: 290px;
+  z-index: 2;
+}
+#peek[hidden] { display: none; }
+.dice-hint {
+  display: grid;
+  gap: 3px;
+  color: #f3e7cf;
+  background: #0e101bf7;
+  border: 1px solid #afa38e;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px #302d32,0 1px 4px #000b;
+  padding: 8px 11px;
+  width: fit-content;
+  max-width: 275px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.dice-hint b { color: #ffe084; font-size: 14px; font-weight: 600; }
+.dice-hint.error b { color: #ff8467; }
